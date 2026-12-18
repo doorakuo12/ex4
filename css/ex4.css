@@ -2,7 +2,7 @@
 
 /*用來宣告全區域自訂數值 統調*/
 :root{
-    --swiper-theme-color:rgba(87, 117, 144, 1);
+    --swiper-theme-color: #884bb2;
 }
 
 body{
@@ -10,23 +10,24 @@ body{
     margin: 0;
     font-size: 1.3rem;
     line-height: 2rem;
-    color:rgba(87, 117, 144, 1);
+    color:#884bb2;
     font-family: "Roboto", sans-serif;
+    background:#FEE558;
 }
 
 ::selection{
-    background: rgba(87, 117, 144, 1);
+    background: #884bb2;
     color: rgba(255, 255, 255, 1);
 }
 
 a{
     text-decoration: none;
-    color: rgba(87, 117, 144, 1);
+    color: #884bb2;
     display: inline-block;
 }
 
 a:hover{
-    color: rgba(87, 117, 144, 1);
+    color: #884bb2;
 }
 
 /*header*/
@@ -34,6 +35,11 @@ header{
     width: 100%;
     height: auto;
     display:flex;
+    color: #884bb2;
+}
+
+.menu svg {
+    fill: #884bb2;
 }
 
 /*logo*/
@@ -56,7 +62,7 @@ nav{
     top:0;
     z-index: 1000000;
 
-    background: rgba(252, 243, 0, 1);
+    background: #70D3ED;
     display: flex;
     justify-content:center;
 }
@@ -69,7 +75,7 @@ nav a{
 
 nav a:hover{
     color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 10px rgba(87, 117, 144, 1);
+    text-shadow: 0px 0px 10px #884bb2;
 }
 
 /*hero*/
@@ -94,7 +100,7 @@ nav a:hover{
 
     font-size: 150px;
     color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 20px rgba(87, 117, 144, 1);
+    text-shadow: 0px 0px 20px #884bb2;
 }
 
 /*輪播ppt*/
@@ -126,8 +132,7 @@ nav a:hover{
 	transform: translate(-50%, -50%);
 
     font-size: 150px;
-    color: rgba(255, 255, 255, 1);
-    text-shadow: 0px 0px 20px rgba(87, 117, 144, 1);
+    color: #FEE558;
 }
 
 .swiper-pagination-bullet{
@@ -147,7 +152,7 @@ section{
 
 section h1{
     flex:0 0 100%;
-    color:rgba(87, 117, 144, 1);
+    color:#884bb2;
     text-align: center;
 }
 
@@ -157,8 +162,9 @@ article{
     height: auto;/*高度改為自動*/
     min-height: 450px;/*最小高度為450*/
     overflow: hidden;
+    background: #fff;
 
-    border:solid 2px rgba(87, 117, 144, 1);
+    border:solid 2px #884bb2;
     border-radius: 20px 0 0 20px;
 }
 
@@ -182,7 +188,7 @@ article{
 	flex:1;/*改顯示比例*/
 	padding: 4%;
 	box-sizing:border-box;
-	color:rgba(87, 117, 144, 1);
+	color:#884bb2;
 	text-align:left;
     line-height: 2rem;
 }
@@ -207,21 +213,21 @@ aside .list{
     justify-content: center;
     align-items: center;
 
-    border-top:solid 2px rgba(87, 117, 144, 1);
-    border-right:solid 2px rgba(87, 117, 144, 1);
-    border-bottom:solid 2px rgba(87, 117, 144, 1);
+    border-top:solid 2px #884bb2;
+    border-right:solid 2px #884bb2;
+    border-bottom:solid 2px #884bb2;
     border-radius: 0 20px 20px 0;
 }
 
 .list:hover{
-	background:rgba(87, 117, 144, 1);
+	background:#884bb2;
 	color:rgba(255, 255, 255, 1);
 	cursor:pointer;
 }
 
 .ch_bg{
-	background:rgba(87, 117, 144, 1);
-	color:rgba(255, 255, 255, 1);
+	background:#70D3ED;
+	color:#884bb2;
 }
 
 /*totop*/
@@ -239,12 +245,12 @@ aside .list{
     border-radius: 50%;
     text-align: center;
     line-height:50px;
-    background:rgba(87, 117, 144, 1);
-    color:rgba(255, 255, 255, 1);
+    background:#70D3ED;
+    color: #884bb2;
 }
 .totopbt a:hover{
     background:rgba(252, 243, 0, 1);
-    color:rgba(87, 117, 144, 1);
+    color:#884bb2;
 }
 
 /*footer*/
@@ -287,7 +293,7 @@ nav{
     flex-direction: column;/*導覽列變垂直*/
 }
 nav a{
-    border-top:solid 1px rgba(87, 117, 144, 1);
+    border-top:solid 1px #884bb2;
 }
 
 /*swiper*/
@@ -312,10 +318,10 @@ aside{
     flex:0 0 50px;
 }
 aside .list{/*更改邊框*/
-    border-top:solid 2px rgba(87, 117, 144, 1);
-    border-right:solid 2px rgba(87, 117, 144, 1);
-    border-bottom:solid 0px rgba(87, 117, 144, 1);
-    border-left:solid 2px rgba(87, 117, 144, 1);
+    border-top:solid 2px #884bb2;
+    border-right:solid 2px #884bb2;
+    border-bottom:solid 0px #884bb2;
+    border-left:solid 2px #884bb2;
     border-radius: 10px 10px 0 0;
 }
 /*article*/
